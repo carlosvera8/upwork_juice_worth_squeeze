@@ -1,0 +1,36 @@
+# Your Upwork freelancer profile — fill this in before running the pipeline
+
+name: Carlos Vera
+title: Data Scientist & ML Engineer
+hourly_rate: 75  # USD
+availability: 30  # hours per week
+
+bio: |
+  I'm a data scientist with hands-on experience building end-to-end ML pipelines,
+  NLP systems, and analytical dashboards. I work with Python, scikit-learn, XGBoost,
+  HuggingFace Transformers, LangChain, pandas, and SQL. I focus on delivering clear
+  business value — not just models — with clean code and well-documented results.
+
+skills:
+  - Machine Learning (classification, regression, forecasting)
+  - NLP & LLMs (fine-tuning, RAG pipelines, document processing)
+  - Exploratory Data Analysis & visualization
+  - Python (pandas, scikit-learn, XGBoost, PyTorch, HuggingFace)
+  - SQL & data wrangling
+  - Streamlit dashboards
+  - API integration & data pipelines
+
+# Brief descriptions of past projects to include in proposals
+# Add your own real projects here
+portfolio:
+  - title: Customer Churn Prediction
+    description: Built an XGBoost model for a SaaS company achieving 89% AUC, reducing churn by 15% through targeted interventions.
+    tags: [ML, classification, XGBoost, Python]
+
+  - title: Document Classification Pipeline
+    description: Designed an NLP pipeline using HuggingFace to classify 50k+ legal documents per day with 94% accuracy.
+    tags: [NLP, HuggingFace, transformers, Python]
+
+  - title: Sales Forecasting Dashboard
+    description: Built a Streamlit dashboard with Prophet-based forecasting for a retail client, updated daily via automated pipeline.
+    tags: [forecasting, EDA, Streamlit, pandas]

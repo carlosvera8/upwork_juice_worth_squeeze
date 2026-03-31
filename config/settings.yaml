@@ -1,0 +1,25 @@
+# Pipeline search and filtering settings
+
+search:
+  keywords:
+    - data scientist
+    - machine learning engineer
+    - NLP engineer
+    - data analysis python
+    - LLM RAG pipeline
+  category: "Data Science & Analytics"
+  budget_min: 200         # USD — skip tiny fixed-price jobs
+  n_results: 20           # jobs to fetch per search run
+  max_proposals_per_run: 5  # safety cap on daily connects spend
+
+scoring:
+  min_score: 60           # jobs below this threshold are skipped
+  model: claude-sonnet-4-6
+
+proposal:
+  model: claude-sonnet-4-6
+  max_tokens: 600
+  target_word_count: 250
+
+# Token file for OAuth (do not commit)
+upwork_token_path: .upwork_token.json
