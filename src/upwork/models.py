@@ -15,12 +15,3 @@ class Job(BaseModel):
     client_reviews: Optional[int] = None
     client_country: Optional[str] = None
     posted_at: Optional[str] = None
-
-
-class Proposal(BaseModel):
-    job: Job
-    score: int
-    score_reasoning: str
-    cover_letter: str
-    bid_amount: Optional[float] = None
-    status: str = "pending"            # pending | approved | submitted | skipped

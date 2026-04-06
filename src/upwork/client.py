@@ -59,25 +59,6 @@ class UpworkClient:
             jobs.append(_parse_job(item))
         return jobs
 
-    def submit_proposal(
-        self,
-        job_id: str,
-        cover_letter: str,
-        bid_amount: Optional[float] = None,
-    ) -> dict:
-        """Submit a proposal to a job. Returns the API response dict."""
-        url = f"{UPWORK_API_BASE}/hr/v4/contractors/applications.json"
-        payload = {
-            "job_ref_number": job_id,
-            "cover_letter": cover_letter,
-        }
-        if bid_amount is not None:
-            payload["charge_rate"] = str(bid_amount)
-
-        response = self.session.post(url, data=payload)
-        response.raise_for_status()
-        return response.json()
-
 
 def _parse_job(item: dict) -> Job:
     """Map a raw Upwork API job dict to a Job model."""
